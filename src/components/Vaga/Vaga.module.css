@@ -5,6 +5,7 @@
   padding: 16px;
   transition: all ease .3s;
   border-radius: 8px;
+  border: solid 2px pink;
 }
 
 .vagaTitulo {
