@@ -7,11 +7,20 @@ export const Form = styled.form`
   padding: 32px;
   border-radius: 12px;
   margin-top: 40px;
+
+  @media (max-width: 430px) {
+    display: block;
+  }
 `
 
 export const Input = styled.input`
   padding: 0 16px;
   outline-color: var(--cor-principal);
+
+  @media (max-width: 430px) {
+    margin-bottom: 15px;
+    width: 100%;
+  }
 `
 
 export const Btn = styled.button`
@@ -23,4 +32,9 @@ export const Btn = styled.button`
   color: var(--cor-secundaria);
   margin-left: 8px;
   cursor: pointer;
+
+  @media (max-width: 430px) {
+    margin-left: 0;
+    width: 100%;
+  }
 `

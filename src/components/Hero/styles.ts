@@ -28,12 +28,18 @@ export const HeroForm = styled.form`
 export const HeroContainer = styled.div`
   position: relative;
   color: #eee;
+  width: 100%;
 `
 export const HeroTitle = styled.h2`
   font-family: Gloock, serif;
   font-size: 48px;
+  text-align: center;
 
-  @media (max-width: 768px) {
+  @media (min-width: 768px) and (max-width: 1023px) {
     font-size: 32px;
+  }
+
+  @media (max-width: 430px) {
+    font-size: 20px;
   }
 `
